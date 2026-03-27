@@ -1,0 +1,217 @@
+@charset "UTF-8";
+
+/* GLOBAL RESET */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body {
+	background: linear-gradient(135deg, #eef2f7, #d9e4f5);
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/* FORM CARD */
+.form-container {
+	background: white;
+	padding: 35px;
+	border-radius: 12px;
+	width: 420px;
+	border: 2px solid #e3e8ee;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* HEADING */
+h1 {
+	text-align: center;
+	margin-bottom: 25px;
+	color: #2c3e50;
+}
+
+/* FORM LAYOUT */
+.employee-form {
+	width: 100%;
+}
+
+/* FORM ROW */
+.form-group {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 18px;
+	font-weight: 500;
+}
+
+/* INPUT */
+.input-field {
+	flex: 1;
+	padding: 10px;
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+.input-field:focus {
+	outline: none;
+	border-color: #3498db;
+	box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* RADIO */
+.form-group input[type="radio"] {
+	margin-left: 10px;
+}
+
+/* BUTTON */
+.submit-btn {
+	width: 100%;
+	padding: 12px;
+	background: #3498db;
+	border: none;
+	color: white;
+	font-size: 16px;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: 0.3s;
+	margin-top: 10px;
+}
+
+.submit-btn:hover {
+	background: #2980b9;
+}
+
+/* TABLE */
+table {
+	width: 95%;
+	margin: 30px auto;
+	border-collapse: collapse;
+	background: white;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+th {
+	background: #3498db;
+	color: white;
+	padding: 12px;
+}
+
+td {
+	padding: 10px;
+	text-align: center;
+}
+
+tr:nth-child(even) {
+	background: #f2f2f2;
+}
+
+tr:hover {
+	background: #eaf3ff;
+}
+
+/* LINKS */
+a {
+	text-decoration: none;
+	color: white;
+	background: #2ecc71;
+	padding: 10px 15px;
+	border-radius: 6px;
+	margin: 5px;
+	display: inline-block;
+	transition: 0.3s;
+}
+
+a:hover {
+	background: #27ae60;
+}
+
+/* LOGIN FORM */
+.main form {
+	display: flex;
+	flex-direction: column;
+}
+
+/* spacing for login fields */
+.main form input[type="email"], .main form input[type="password"] {
+	margin-bottom: 15px;
+}
+
+/* login button */
+.main form input[type="submit"] {
+	margin-top: 10px;
+}
+
+/* login text spacing */
+.main form {
+	line-height: 35px;
+}
+
+/* LOGIN FORM FIX */
+.main form {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+/* make login inputs full width */
+.main input[type="email"], .main input[type="password"] {
+	width: 100%;
+	padding: 12px;
+	border-radius: 6px;
+	border: 1px solid #ccc;
+}
+
+/* login button styling */
+.main input[type="submit"] {
+	width: 100%;
+	padding: 12px;
+	background: #3498db;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 16px;
+}
+
+.main input[type="submit"]:hover {
+	background: #2980b9;
+}
+
+/* LOGIN CARD WITH BORDER + SHADE */
+.main {
+	background: white;
+	padding: 40px;
+	border-radius: 12px;
+	width: 400px;
+	/* outer border */
+	border: 2px solid #e4e9f0;
+	/* soft shadow */
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12), 0 2px 6px
+		rgba(0, 0, 0, 0.08);
+}
+
+/* optional hover effect */
+.main:hover {
+	box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18), 0 4px 10px
+		rgba(0, 0, 0, 0.12);
+}
+
+/* RESPONSIVE */
+@media ( max-width :768px) {
+	.form-container {
+		width: 90%;
+	}
+	table {
+		font-size: 12px;
+	}
+	a {
+		display: block;
+		margin: 10px auto;
+	}
+}
